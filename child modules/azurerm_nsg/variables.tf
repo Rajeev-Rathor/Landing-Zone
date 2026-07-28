@@ -1,0 +1,3 @@
+variable "N_sg" {
+  
+}

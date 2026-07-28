@@ -1,0 +1,13 @@
+title = "Custom Rules"
+
+[[rules]]
+id = "terraform-admin-password"
+description = "Terraform hardcoded passwords"
+regex = '''(?i)(password|passwd|pwd)\s*[:=]\s*["']?[A-Za-z0-9@#$%^&*!._-]{6,}["']?'''
+tags = ["password", "credential","terraform"]
+
+[[rules]]
+id = "github-pat"
+description = "Detect GitHub Personal Access Token"
+regex = '''ghp_[A-Za-z0-9]{36}'''
+tags = ["github", "token"]
