@@ -1,3 +1,6 @@
+.terraform.lock.hcl
+gitleaks-report.json
+.gitleaks.toml
 # Local .terraform directories
 .terraform/
 
